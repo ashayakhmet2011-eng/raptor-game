@@ -86,7 +86,7 @@ wss.on('connection', (ws) => {
     }
     else if (m.t === 's') {
       const now = Date.now(); if (now - me.t < 40) return; me.t = now;
-      me.x = num(m.x, -1200, 1200); me.z = num(m.z, -1200, 1200); me.psi = num(m.psi, -1e4, 1e4);
+      me.x = num(m.x, -2500, 2500); me.z = num(m.z, -2500, 2500); me.psi = num(m.psi, -1e4, 1e4);
       me.v = num(m.v, -60, 60); me.st = num(m.st, -1, 1); me.vi = num(m.vi, 0, 5) | 0;
       me.l = m.l ? 1 : 0; me.d = m.d ? 1 : 0;
     }
